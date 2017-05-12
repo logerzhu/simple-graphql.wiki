@@ -1,5 +1,3 @@
-# Transaction
-
 Simple-GraphQL generate [Sequelize](http://docs.sequelizejs.com/en/v3/) models to connect Database. 
 To know more about Sequelize trasaction usage, refer to http://docs.sequelizejs.com/en/v3/docs/transactions/ .
 
