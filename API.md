@@ -337,7 +337,7 @@ The model definition, include fields / links / queries / mutation / association 
     $type:BaseFieldType,
     description?:string,
     enumValues?:Array<string>,
-    defaultValue?:any,
+    default?:any,
     required?:boolean,
     hidden?: boolean,                    
     searchable?: boolean,                 
