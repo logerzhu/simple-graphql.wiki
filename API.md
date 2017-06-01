@@ -411,6 +411,7 @@ The model definition, include fields / links / queries / mutation / association 
   type QueryConfig ={
     $type:LinkedFieldType,
     description?:string,
+    config?:any,
     args?:ArgsType,
     resolve: (args:{[string]: any},
               context:any,
@@ -427,6 +428,7 @@ The model definition, include fields / links / queries / mutation / association 
   ```
   type MutationConfig ={
     description?:string,
+    config?:any,
     inputFields:ArgsType,
     outputFields:{[string]:LinkedFieldType},
     mutateAndGetPayload:(args:{[string]: any},
