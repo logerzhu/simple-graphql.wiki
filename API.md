@@ -460,8 +460,8 @@ The model definition, include fields / links / queries / mutation / association 
       hooks?: boolean,
       as?:string|Object,
       foreignKey?:string|Object,
-      onDelete?: 'SET NULL' | 'CASCADE',
-      onUpdate?: 'CASCADE',
+      onDelete?: 'SET NULL' | 'CASCADE' | 'RESTRICT' | 'SET DEFAULT' | 'NO ACTION',
+      onUpdate?: 'SET NULL' | 'CASCADE' | 'RESTRICT' | 'SET DEFAULT' | 'NO ACTION',
       constraints?:boolean
     }
   }
@@ -481,8 +481,8 @@ The model definition, include fields / links / queries / mutation / association 
       hooks?: boolean,
       as?:string|Object,
       foreignKey?:string|Object,
-      onDelete?: 'SET NULL' | 'CASCADE',
-      onUpdate?: 'CASCADE',
+      onDelete?: 'SET NULL' | 'CASCADE' | 'RESTRICT' | 'SET DEFAULT' | 'NO ACTION',
+      onUpdate?: 'SET NULL' | 'CASCADE' | 'RESTRICT' | 'SET DEFAULT' | 'NO ACTION',
       constraints?:boolean
     }
   }
@@ -502,8 +502,8 @@ The model definition, include fields / links / queries / mutation / association 
       as?:string|Object,
       foreignKey?:string|Object,
       scope?:Object,
-      onDelete?: 'SET NULL' | 'CASCADE',
-      onUpdate?: 'CASCADE',
+      onDelete?: 'SET NULL' | 'CASCADE' | 'RESTRICT' | 'SET DEFAULT' | 'NO ACTION',
+      onUpdate?: 'SET NULL' | 'CASCADE' | 'RESTRICT' | 'SET DEFAULT' | 'NO ACTION',
       constraints?:boolean,
       sort?:Array<{field:string, order:'ASC'|'DESC'}>
     }
@@ -531,8 +531,8 @@ The model definition, include fields / links / queries / mutation / association 
       otherKey?:string|Object,
       scope?:Object,
       timestamps?:boolean,
-      onDelete?: 'SET NULL' | 'CASCADE',
-      onUpdate?: 'CASCADE',
+      onDelete?: 'SET NULL' | 'CASCADE' | 'RESTRICT' | 'SET DEFAULT' | 'NO ACTION',
+      onUpdate?: 'SET NULL' | 'CASCADE' | 'RESTRICT' | 'SET DEFAULT' | 'NO ACTION',
       constraints?:boolean
     }
   }
