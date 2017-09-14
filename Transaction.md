@@ -3,7 +3,7 @@ To know more about Sequelize trasaction usage, refer to http://docs.sequelizejs.
 
 ## Automatically pass transactions to all mutations
 
-- [Enable CLS on Sequelize](http://docs.sequelizejs.com/en/v3/docs/transactions/#automatically-pass-transactions-to-all-queries)
+- [Enable CLS on Sequelize](http://docs.sequelizejs.com/manual/tutorial/transactions.html#automatically-pass-transactions-to-all-queries)
 > To automatically pass the transaction to all queries you must install the [continuation local storage](https://github.com/othiym23/node-continuation-local-storage) (CLS) module and instantiate a namespace in your own code:
 >
 > ```
