@@ -1,5 +1,5 @@
-Simple-GraphQL generate [Sequelize](http://docs.sequelizejs.com/en/v3/) models to connect Database. 
-To know more about Sequelize trasaction usage, refer to http://docs.sequelizejs.com/en/v3/docs/transactions/ .
+Simple-GraphQL generate [Sequelize](http://docs.sequelizejs.com/) models to connect Database. 
+To know more about Sequelize trasaction usage, refer to http://docs.sequelizejs.com/manual/tutorial/transactions.html .
 
 ## Automatically pass transactions to all mutations
 
@@ -13,7 +13,7 @@ To know more about Sequelize trasaction usage, refer to http://docs.sequelizejs.
 > To enable CLS you must tell sequelize which namespace to use by setting it as a property on the sequelize constructor:
 > ```
 > var Sequelize = require('sequelize');
-> Sequelize.cls = namespace;
+> Sequelize.useCLS(namespace);
 > 
 > new Sequelize(....);
 > ```
